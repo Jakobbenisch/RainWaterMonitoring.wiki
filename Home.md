@@ -4,7 +4,7 @@
 
 ## Experiences and prospectives
 
-* Prefilter is necessairy before the flow sensor
-* Stable signal for the logging process is recommended
+* A Prefilter is necessairy before water enters the sensor
+* A Stable signal as trigger for the logging process is recommended
 * Protection measures for overflow/blockage should be taken
 * For future applications: Reduction in sensors and simplifications are recommended
