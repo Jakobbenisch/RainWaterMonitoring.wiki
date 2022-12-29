@@ -1,8 +1,8 @@
 ## Wiring
-![](![wiring](https://user-images.githubusercontent.com/48692257/209973209-7cdd7d1b-cdc7-4375-bfe9-50b6981145f9.png))
+[(![wiring](https://user-images.githubusercontent.com/48692257/209973209-7cdd7d1b-cdc7-4375-bfe9-50b6981145f9.png))](https://github.com/Jakobbenisch/RainWaterMonitoring/issues/1#issue-1513831393)
 
 
-## Experiences:
+## Experiences and prospectives
 
 * Prefilter is necessairy before the flow sensor
 * Stable signal for the logging process is recommended
